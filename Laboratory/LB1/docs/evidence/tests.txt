@@ -1,0 +1,18 @@
+test_all_weak_keys_and_parity_variants (test_des.DESTests.test_all_weak_keys_and_parity_variants) ... ok
+test_invalid_block_length (test_des.DESTests.test_invalid_block_length) ... ok
+test_invalid_ciphertext (test_des.DESTests.test_invalid_ciphertext) ... ok
+test_invalid_key_format (test_des.DESTests.test_invalid_key_format) ... ok
+test_invalid_padding (test_des.DESTests.test_invalid_padding) ... ok
+test_invalid_utf8 (test_des.DESTests.test_invalid_utf8) ... ok
+test_key_parity_does_not_change_cipher (test_des.DESTests.test_key_parity_does_not_change_cipher) ... ok
+test_key_schedule (test_des.DESTests.test_key_schedule) ... ok
+test_pkcs7_block_lengths (test_des.DESTests.test_pkcs7_block_lengths) ... ok
+test_second_vector (test_des.DESTests.test_second_vector) ... ok
+test_standard_decryption (test_des.DESTests.test_standard_decryption) ... ok
+test_standard_vector (test_des.DESTests.test_standard_vector) ... ok
+test_unicode_round_trip (test_des.DESTests.test_unicode_round_trip) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.087s
+
+OK

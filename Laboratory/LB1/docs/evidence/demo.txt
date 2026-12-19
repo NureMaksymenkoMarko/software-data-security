@@ -1,0 +1,10 @@
+Key:        133457799BBCDFF1
+Plaintext:  0123456789ABCDEF
+Ciphertext: 85E813540F0AB405
+Expected:   85E813540F0AB405
+Decrypted:  0123456789ABCDEF
+UTF-8 original: Привіт, DES!
+UTF-8 HEX:      86E39D035812915CBCFDD1635D3B7FD4ACA96525CA1CECEA
+UTF-8 restored: Привіт, DES!
+Weak key rejected: Слабкий або напівслабкий ключ DES. Оберіть інший.
+RESULT: PASS
