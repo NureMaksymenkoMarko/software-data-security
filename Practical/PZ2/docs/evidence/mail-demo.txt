@@ -1,0 +1,7 @@
+﻿Original: Привіт! Перевірка захищеної електронної пошти.
+Encrypted: DtnWEDSfQ+JIYoo1sA1BAL4vRES6ohFVoWxRYKT3PA+6E9FTknj3EsZh3fP1Fxbiy5qX2h2iXpL2LTS36alYatC1NciKfJCOCsWJ6MpFejaKobaAnFU=
+SMTP: OK
+POP3: OK
+Received: DtnWEDSfQ+JIYoo1sA1BAL4vRES6ohFVoWxRYKT3PA+6E9FTknj3EsZh3fP1Fxbiy5qX2h2iXpL2LTS36alYatC1NciKfJCOCsWJ6MpFejaKobaAnFU=
+Decrypted: Привіт! Перевірка захищеної електронної пошти.
+RESULT: PASS

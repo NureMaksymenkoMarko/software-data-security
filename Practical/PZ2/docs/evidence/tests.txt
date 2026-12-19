@@ -1,0 +1,26 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\drmak\security-pz2\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\drmak\security-pz2
+collecting ... collected 18 items
+
+test_crypto.py::test_roundtrip[Hello, world!] PASSED                     [  5%]
+test_crypto.py::test_roundtrip[\u041f\u0440\u0438\u0432\u0456\u0442, \u0423\u043a\u0440\u0430\u0457\u043d\u043e!] PASSED [ 11%]
+test_crypto.py::test_roundtrip[\u0411\u0435\u0437\u043f\u0435\u043a\u0430 \u043f\u0440\u043e\u0433\u0440\u0430\u043c \u0442\u0430 \u0434\u0430\u043d\u0438\u0445] PASSED [ 16%]
+test_crypto.py::test_roundtrip[1234567890 !@#$%] PASSED                  [ 22%]
+test_crypto.py::test_roundtrip[Encrypted message \U0001f510] PASSED      [ 27%]
+test_crypto.py::test_roundtrip[First line\nSecond line] PASSED           [ 33%]
+test_crypto.py::test_key_length PASSED                                   [ 38%]
+test_crypto.py::test_fresh_keys PASSED                                   [ 44%]
+test_crypto.py::test_known_xor_vector PASSED                             [ 50%]
+test_crypto.py::test_empty_message PASSED                                [ 55%]
+test_crypto.py::test_invalid_key_length PASSED                           [ 61%]
+test_crypto.py::test_invalid_base64 PASSED                               [ 66%]
+test_mail.py::test_mail_roundtrip PASSED                                 [ 72%]
+test_mail.py::test_mail_does_not_include_key PASSED                      [ 77%]
+test_mail.py::test_empty_mailbox PASSED                                  [ 83%]
+test_mail.py::test_latest_message PASSED                                 [ 88%]
+test_mail.py::test_invalid_ciphertext[] PASSED                           [ 94%]
+test_mail.py::test_invalid_ciphertext[%%%] PASSED                        [100%]
+
+============================= 18 passed in 4.13s ==============================
