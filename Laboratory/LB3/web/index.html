@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="uk">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Хеш-функції — ЛБ №3</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><p class="eyebrow">Безпека програм та даних</p><h1>Хеш-функції</h1><p>Порівняння дайджестів файлів</p></header>
+<aside>Навчальна функція з коротким хешем. Збіг дайджестів не гарантує цілісності.</aside>
+<section class="files">
+<div class="file"><h2>Еталонний файл</h2><label for="original">Виберіть оригінал</label><input id="original" type="file"><p id="originalName" class="name">Файл не вибрано</p></div>
+<div class="file"><h2>Файл для перевірки</h2><label for="candidate">Виберіть файл</label><input id="candidate" type="file"><p id="candidateName" class="name">Файл не вибрано</p></div>
+</section>
+<section class="results"><h2>Дайджести</h2><div class="actions"><button id="calculate">Обчислити та порівняти</button><button id="clear" class="secondary">Очистити</button></div>
+<div class="scroll"><table><thead><tr><th>Довжина</th><th>Еталон</th><th>Перевірка</th><th>Результат</th></tr></thead><tbody>
+<tr><th>2 біти</th><td id="a2">—</td><td id="b2">—</td><td id="r2">—</td></tr>
+<tr><th>4 біти</th><td id="a4">—</td><td id="b4">—</td><td id="r4">—</td></tr>
+<tr><th>8 бітів</th><td id="a8">—</td><td id="b8">—</td><td id="r8">—</td></tr>
+</tbody></table></div>
+<p id="status" role="status" aria-live="polite">Виберіть один або два файли (до 5 МіБ кожен).</p></section>
+</main><script src="/app.js"></script></body></html>

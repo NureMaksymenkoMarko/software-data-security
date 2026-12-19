@@ -1,0 +1,6 @@
+original.docx: Початковий документ. ЛБ №3.
+original.png: PNG (96, 64) (40, 100, 180)
+original.py: print("Original source")
+collision.docx: Змінений документ. Варіант 32. ЛБ №3.
+collision.png: PNG (96, 64) (230, 1, 60)
+collision.py: print("Modified source 27")

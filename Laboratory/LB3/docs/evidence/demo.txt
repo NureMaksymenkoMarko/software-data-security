@@ -1,0 +1,29 @@
+=== LB3: short hash and integrity ===
+2 bits: trials=3315, average=51.13%, >=30%: 2537/3315, min=0.0%
+4 bits: trials=3315, average=50.60%, >=30%: 2307/3315, min=0.0%
+8 bits: trials=3315, average=50.05%, >=30%: 2854/3315, min=0.0%
+
+=== Automatic file collisions ===
+.docx: attempts=32, different bytes=True
+  2 bits: 01 == 01
+  4 bits: 0001 == 0001
+  8 bits: 01000001 == 01000001
+  SHA-256 differs: True
+.py: attempts=27, different bytes=True
+  2 bits: 10 == 10
+  4 bits: 0110 == 0110
+  8 bits: 10000110 == 10000110
+  SHA-256 differs: True
+.png: attempts=241, different bytes=True
+  2 bits: 11 == 11
+  4 bits: 0111 == 0111
+  8 bits: 10100111 == 10100111
+  SHA-256 differs: True
+
+=== RSA signature of 8-bit digest ===
+RSA modulus: 2048 bits
+Signature: 256 bytes
+Original verifies: True
+Different digest verifies: False
+Colliding file verifies: True (short hash limitation)
+RESULT: PASS
