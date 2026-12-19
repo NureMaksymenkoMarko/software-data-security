@@ -1,0 +1,2 @@
+Browser integration test NOT RUN: Chromium executable unavailable in reconstruction environment (/usr/bin/chromium wrapper could not find executable).
+Python HTTP and JavaScript-to-Python exchange tests passed; manual browser verification on Windows remains required.

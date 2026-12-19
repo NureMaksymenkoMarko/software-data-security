@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="uk">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RSA — Лабораторна робота №2</title><link rel="stylesheet" href="/style.css"></head>
+<body><main>
+<header><p class="eyebrow">Безпека програм та даних</p><h1>RSA</h1><p>Шифрування даних та обмін із локальним сервером</p></header>
+<aside>Навчальний приклад: textbook RSA без OAEP, лише для тестових повідомлень.</aside>
+<section class="keys">
+<div><h2>Ключі браузера</h2><button id="generate">Згенерувати ключі</button><p id="clientInfo">Ключі ще не створені</p><label for="clientKey">Відкритий ключ (n, e)</label><textarea id="clientKey" readonly rows="4"></textarea><p class="muted">Закритий ключ залишається в пам’яті браузера.</p></div>
+<div><h2>Ключ сервера</h2><button id="load">Отримати відкритий ключ</button><p id="serverInfo">Очікується підключення</p><label for="serverKey">Відкритий ключ (n, e)</label><textarea id="serverKey" readonly rows="4"></textarea></div>
+</section>
+<section><h2>Обмін повідомленнями</h2>
+<label for="message">Відкрите повідомлення</label><textarea id="message" rows="3">Привіт! Це тест RSA.</textarea>
+<div class="actions"><button id="encrypt" disabled>Зашифрувати</button><button id="send" disabled>Надіслати на сервер</button><button id="decrypt" disabled>Розшифрувати відповідь</button></div>
+<div class="exchange">
+<div><label for="sent">Шифротекст запиту (HEX)</label><textarea id="sent" rows="7" readonly></textarea></div>
+<div><label for="received">Шифротекст відповіді (HEX)</label><textarea id="received" rows="7" readonly></textarea></div>
+</div><label for="result">Розшифрована відповідь сервера</label><textarea id="result" rows="3" readonly></textarea>
+<p id="status" role="status" aria-live="polite">Створіть ключі браузера та отримайте ключ сервера.</p></section>
+</main><script type="module" src="/app.mjs"></script></body></html>

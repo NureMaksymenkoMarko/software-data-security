@@ -1,0 +1,5 @@
+JavaScript RSA: PASS (known vector, inverse, primes, key size, UTF-8, limits)
+127.0.0.1 - - [19/Dec/2026 20:41:28] "GET /api/public-key HTTP/1.1" 200 -
+RSA exchange OK: 633 bytes; response encrypted
+127.0.0.1 - - [19/Dec/2026 20:41:28] "POST /api/exchange HTTP/1.1" 200 -
+HTTP JavaScript ↔ Python encrypted exchange: PASS

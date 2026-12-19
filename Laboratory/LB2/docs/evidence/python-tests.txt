@@ -1,0 +1,21 @@
+test_bad_request (test_rsa.HTTPTests.test_bad_request) ... 127.0.0.1 - - [19/Dec/2026 20:42:21] "POST /api/exchange HTTP/1.1" 400 -
+ok
+test_encrypted_echo (test_rsa.HTTPTests.test_encrypted_echo) ... RSA exchange OK: 27 bytes; response encrypted
+127.0.0.1 - - [19/Dec/2026 20:42:21] "POST /api/exchange HTTP/1.1" 200 -
+ok
+test_public_key_only (test_rsa.HTTPTests.test_public_key_only) ... 127.0.0.1 - - [19/Dec/2026 20:42:21] "GET /api/public-key HTTP/1.1" 200 -
+ok
+test_web_page (test_rsa.HTTPTests.test_web_page) ... 127.0.0.1 - - [19/Dec/2026 20:42:21] "GET / HTTP/1.1" 200 -
+ok
+test_invalid_ciphertext (test_rsa.RSATests.test_invalid_ciphertext) ... ok
+test_invalid_public (test_rsa.RSATests.test_invalid_public) ... ok
+test_key_bits (test_rsa.RSATests.test_key_bits) ... ok
+test_known_vector (test_rsa.RSATests.test_known_vector) ... ok
+test_limits (test_rsa.RSATests.test_limits) ... ok
+test_prime_checks (test_rsa.RSATests.test_prime_checks) ... ok
+test_unicode (test_rsa.RSATests.test_unicode) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 5.796s
+
+OK
