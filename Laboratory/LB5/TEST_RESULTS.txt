@@ -1,4 +1,4 @@
-Фактичні результати тестування (Linux)
+﻿Фактичні результати тестування (Linux)
 Python 3.12.16
 test_invalid_signature (test_payment.PaymentTests.test_invalid_signature) ... ok
 test_legacy_sha1_formula (test_payment.PaymentTests.test_legacy_sha1_formula) ... ok
@@ -36,4 +36,11 @@ PASS: симуляція успішної та неуспішної оплати
 PASS: відхилення підробленого підпису і зміненої суми; захист від повтору.
 PASS: статуси збережено у SQLite.
 PASS: JavaScript синтаксично коректний.
-Зовнішній LiqPay Sandbox: НЕ перевірено (немає ключів).
+Зовнішня перевірка LiqPay Sandbox (20.12.2026):
+PASS: платіжну сторінку відкрито.
+PASS: тестовий платіж 450,00 UAH.
+PASS: ID транзакції 2973985620.
+PASS: статус отримано через API LiqPay.
+PASS: замовлення має статус «Оплачено (тест)».
+Зовнішній автоматичний callback не перевірявся.
+
