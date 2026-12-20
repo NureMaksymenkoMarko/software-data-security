@@ -1,0 +1,39 @@
+Фактичні результати тестування (Linux)
+Python 3.12.16
+test_invalid_signature (test_payment.PaymentTests.test_invalid_signature) ... ok
+test_legacy_sha1_formula (test_payment.PaymentTests.test_legacy_sha1_formula) ... ok
+test_live_keys_rejected (test_payment.PaymentTests.test_live_keys_rejected) ... ok
+test_modified_data (test_payment.PaymentTests.test_modified_data) ... ok
+test_roundtrip_utf8 (test_payment.PaymentTests.test_roundtrip_utf8) ... ok
+test_sandbox_checkout (test_payment.PaymentTests.test_sandbox_checkout) ... ok
+test_sha3_official_vector (test_payment.PaymentTests.test_sha3_official_vector) ... ok
+test_wrong_key (test_payment.PaymentTests.test_wrong_key) ... ok
+test_bad_email (test_store.OrderTests.test_bad_email) ... ok
+test_failure (test_store.OrderTests.test_failure) ... ok
+test_idempotency (test_store.OrderTests.test_idempotency) ... ok
+test_no_status_downgrade (test_store.OrderTests.test_no_status_downgrade) ... ok
+test_paid_duplicate (test_store.OrderTests.test_paid_duplicate) ... ok
+test_pending_duplicate (test_store.OrderTests.test_pending_duplicate) ... ok
+test_pending_initial (test_store.OrderTests.test_pending_initial) ... ok
+test_persistence (test_store.OrderTests.test_persistence) ... ok
+test_replay (test_store.OrderTests.test_replay) ... ok
+test_retry_after_failure (test_store.OrderTests.test_retry_after_failure) ... ok
+test_sandbox_disables_local (test_store.OrderTests.test_sandbox_disables_local) ... ok
+test_server_price (test_store.OrderTests.test_server_price) ... ok
+test_success (test_store.OrderTests.test_success) ... ok
+test_tamper (test_store.OrderTests.test_tamper) ... ok
+test_wrong_amount (test_store.OrderTests.test_wrong_amount) ... ok
+test_wrong_currency (test_store.OrderTests.test_wrong_currency) ... ok
+test_wrong_merchant (test_store.OrderTests.test_wrong_merchant) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.027s
+
+OK
+PASS: каталог і ресурси вебінтерфейсу.
+PASS: два замовлення створено, сума з каталогу.
+PASS: симуляція успішної та неуспішної оплати.
+PASS: відхилення підробленого підпису і зміненої суми; захист від повтору.
+PASS: статуси збережено у SQLite.
+PASS: JavaScript синтаксично коректний.
+Зовнішній LiqPay Sandbox: НЕ перевірено (немає ключів).
