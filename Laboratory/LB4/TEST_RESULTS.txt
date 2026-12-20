@@ -1,0 +1,41 @@
+Фактичні результати тестування у середовищі розробки (Linux)
+Python 3.12.16
+v24.24.0
+
+test_atomic_validation (test_server.RoomTests.test_atomic_validation) ... ok
+test_duplicate_name (test_server.RoomTests.test_duplicate_name) ... ok
+test_invalid_iv (test_server.RoomTests.test_invalid_iv) ... ok
+test_invalid_token (test_server.RoomTests.test_invalid_token) ... ok
+test_leave (test_server.RoomTests.test_leave) ... ok
+test_reject_plaintext (test_server.RoomTests.test_reject_plaintext) ... ok
+test_three_users (test_server.RoomTests.test_three_users) ... ok
+test_two_recipients (test_server.RoomTests.test_two_recipients) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+
+✔ Навчальний приклад: Y1=8, Y2=19, K=2 (3.399314ms)
+✔ 2048-бітний модуль та генератор (0.218008ms)
+✔ Три попарні секрети збігаються з обох боків (94.718616ms)
+✔ Некоректні публічні ключі відхиляються (0.622967ms)
+✔ Однаковий відбиток ключа з обох боків (41.114361ms)
+✔ Шифрування UTF-8 для двох отримувачів (60.011695ms)
+✔ Чужий ключ, змінений шифротекст і неправильний AAD відхиляються (30.145708ms)
+✔ Новий IV для кожного повідомлення (14.896814ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 393.250178
+
+PASS: HTTP сервер віддає всі 4 ресурси інтерфейсу.
+PASS: 4 незалежні клієнти отримали відкриті ключі.
+PASS: 4 відправники, 12 зашифрованих доставок, UTF-8 відновлено.
+PASS: вихід четвертого учасника оновлює список.
+
+Браузерний тест: НЕ виконано — /usr/lib/chromium/chromium відсутній.
